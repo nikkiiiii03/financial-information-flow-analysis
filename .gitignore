@@ -1,0 +1,42 @@
+# Local review notes and generated runs
+/audit/
+/outputs/
+/runs/
+/results/*
+
+# External inputs and original exports
+/data/
+/lib/
+*.jar
+*.class
+*.ipynb
+*.pdf
+*.pptx
+*.zip
+*.tar
+*.gz
+*.csv
+!/results/historical_primary.csv
+
+# Python and local tooling
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.env
+.env.*
+*.log
+
+# Keep the three figures used in the documentation
+/assets/*
+!/assets/primary-p-values.png
+!/assets/research-workflow.png
+!/assets/sample-construction.png
