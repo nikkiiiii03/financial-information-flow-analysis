@@ -1,0 +1,7 @@
+exchange-calendars==4.13.2
+JPype1==1.7.1
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==3.1.0
+scipy==1.17.1
+statsmodels==0.15.0
