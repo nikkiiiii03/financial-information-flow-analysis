@@ -1,4 +1,4 @@
-# S&P 500 与黄金 ETF 的信息传递
+# Information Flow Analysis Between the S&P 500 and SPDR Gold Shares | S&P 500 与黄金 ETF 的信息传递
 
 [English](#english) | [简体中文](#简体中文) | [繁體中文](#繁體中文)
 
